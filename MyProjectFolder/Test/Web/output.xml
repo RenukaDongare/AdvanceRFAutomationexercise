@@ -1,0 +1,79 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.7 on win32)" generated="2026-06-17T00:16:46.777687" rpa="false" schemaversion="5">
+<suite id="s1" name="Login" source="C:\Users\rendonga\OneDrive - Capgemini\Desktop\VusualStudioAllfolder\AutomationRF\MyProjectFolder\Test\Web\Scenario\login.robot">
+<test id="s1-t1" name="Login To Application" line="7">
+<kw name="User Open Login Page" owner="support">
+<kw name="User Should Be Able To Open Login Page" owner="businessLogic">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-17T00:16:47.257912" level="INFO">Opening browser 'Chrome' to base url 'https://automationexercise.com/login'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-17T00:16:47.257912" elapsed="5.570981"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-17T00:16:52.828893" elapsed="0.028721"/>
+</kw>
+<status status="PASS" start="2026-06-17T00:16:47.257912" elapsed="5.599702"/>
+</kw>
+<status status="PASS" start="2026-06-17T00:16:47.257912" elapsed="5.599702"/>
+</kw>
+<kw name="User Enters Credentials" owner="support">
+<kw name="User Should Be Able To Login" owner="businessLogic">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-17T00:16:52.861909" level="INFO">Typing text 'dongarerenuka2151@gmail.com' into text field '//input[@data-qa='login-email']'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-17T00:16:52.861909" elapsed="0.160529"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-17T00:16:53.023453" level="INFO">Typing text 'Siddhi@123' into text field '//input[@name='email']/following::input[@name='password'][1]'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-17T00:16:53.022438" elapsed="0.132504"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-17T00:16:53.154942" level="INFO">Clicking button '//form//button[normalize-space()='Login']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-17T00:16:53.154942" elapsed="3.380597"/>
+</kw>
+<status status="PASS" start="2026-06-17T00:16:52.861909" elapsed="3.673630"/>
+</kw>
+<status status="PASS" start="2026-06-17T00:16:52.861909" elapsed="3.674627"/>
+</kw>
+<kw name="User Closes Browser" owner="support">
+<kw name="User Should Close Browser" owner="businessLogic">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-17T00:16:56.537538" elapsed="2.430339"/>
+</kw>
+<status status="PASS" start="2026-06-17T00:16:56.537538" elapsed="2.430339"/>
+</kw>
+<status status="PASS" start="2026-06-17T00:16:56.536536" elapsed="2.431341"/>
+</kw>
+<doc>Verify that user can log in successfully</doc>
+<tag>Login</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-06-17T00:16:47.257912" elapsed="11.710939"/>
+</test>
+<status status="PASS" start="2026-06-17T00:16:46.784885" elapsed="12.184966"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Login</stat>
+<stat pass="1" fail="0" skip="0">Smoke</stat>
+</tag>
+<suite>
+<stat name="Login" id="s1" pass="1" fail="0" skip="0">Login</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>

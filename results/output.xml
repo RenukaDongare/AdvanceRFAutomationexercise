@@ -1,0 +1,117 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<robot generator="Robot 7.4.2 (Python 3.11.7 on win32)" generated="2026-06-16T19:10:15.979311" rpa="false" schemaversion="5">
+<suite id="s1" name="AutomationRF" source="C:\Users\rendonga\OneDrive - Capgemini\Desktop\VusualStudioAllfolder\AutomationRF">
+<suite id="s1-s1" name="MyProjectFolder" source="C:\Users\rendonga\OneDrive - Capgemini\Desktop\VusualStudioAllfolder\AutomationRF\MyProjectFolder">
+<suite id="s1-s1-s1" name="Test" source="C:\Users\rendonga\OneDrive - Capgemini\Desktop\VusualStudioAllfolder\AutomationRF\MyProjectFolder\Test">
+<suite id="s1-s1-s1-s1" name="Web" source="C:\Users\rendonga\OneDrive - Capgemini\Desktop\VusualStudioAllfolder\AutomationRF\MyProjectFolder\Test\Web">
+<suite id="s1-s1-s1-s1-s1" name="Scenario" source="C:\Users\rendonga\OneDrive - Capgemini\Desktop\VusualStudioAllfolder\AutomationRF\MyProjectFolder\Test\Web\Scenario">
+<suite id="s1-s1-s1-s1-s1-s1" name="Logout" source="C:\Users\rendonga\OneDrive - Capgemini\Desktop\VusualStudioAllfolder\AutomationRF\MyProjectFolder\Test\Web\Scenario\logout.robot">
+<test id="s1-s1-s1-s1-s1-s1-t1" name="Logout From Application" line="7">
+<kw name="User Open Login Page" owner="support">
+<kw name="User Should Be Able To Open Login Page" owner="businessLogic">
+<kw name="Open Browser" owner="SeleniumLibrary">
+<msg time="2026-06-16T19:10:16.504233" level="INFO">Opening browser 'Chrome' to base url 'https://automationexercise.com/login'.</msg>
+<arg>${LOGIN_URL}</arg>
+<arg>Chrome</arg>
+<doc>Opens a new browser instance to the optional ``url``.</doc>
+<status status="PASS" start="2026-06-16T19:10:16.503234" elapsed="5.808017"/>
+</kw>
+<kw name="Maximize Browser Window" owner="SeleniumLibrary">
+<doc>Maximizes current browser window.</doc>
+<status status="PASS" start="2026-06-16T19:10:22.312252" elapsed="0.039698"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:16.502233" elapsed="5.849717"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:16.501234" elapsed="5.850716"/>
+</kw>
+<kw name="User Enters Credentials" owner="support">
+<kw name="User Should Be Able To Login" owner="businessLogic">
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-16T19:10:22.354950" level="INFO">Typing text 'dongarerenuka2151@gmail.com' into text field '//input[@data-qa='login-email']'.</msg>
+<arg>${EMAIL_FIELD}</arg>
+<arg>${EMAIL}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-16T19:10:22.353950" elapsed="0.207904"/>
+</kw>
+<kw name="Input Text" owner="SeleniumLibrary">
+<msg time="2026-06-16T19:10:22.563852" level="INFO">Typing text 'Siddhi@123' into text field '//input[@name='email']/following::input[@name='password'][1]'.</msg>
+<arg>${PASSWORD_FIELD}</arg>
+<arg>${PASSWORD}</arg>
+<doc>Types the given ``text`` into the text field identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-16T19:10:22.562853" elapsed="0.106272"/>
+</kw>
+<kw name="Click Button" owner="SeleniumLibrary">
+<msg time="2026-06-16T19:10:22.670125" level="INFO">Clicking button '//form//button[normalize-space()='Login']'.</msg>
+<arg>${LOGIN_BUTTON}</arg>
+<doc>Clicks the button identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-16T19:10:22.669125" elapsed="4.461396"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:22.352956" elapsed="4.778561"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:22.351950" elapsed="4.779567"/>
+</kw>
+<kw name="User Logs Out Of Application" owner="support">
+<kw name="User Should Be Able To Logout" owner="businessLogic">
+<kw name="Wait Until Element Is Visible" owner="SeleniumLibrary">
+<arg>${LOGOUT_BUTTON}</arg>
+<arg>10s</arg>
+<doc>Waits until the element ``locator`` is visible.</doc>
+<status status="PASS" start="2026-06-16T19:10:27.134519" elapsed="0.037892"/>
+</kw>
+<kw name="Click Element" owner="SeleniumLibrary">
+<msg time="2026-06-16T19:10:27.174433" level="INFO">Clicking element '//a[contains(text(),'Logout')]'.</msg>
+<arg>${LOGOUT_BUTTON}</arg>
+<doc>Click the element identified by ``locator``.</doc>
+<status status="PASS" start="2026-06-16T19:10:27.173408" elapsed="1.138436"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:27.133526" elapsed="1.179320"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:27.132520" elapsed="1.180326"/>
+</kw>
+<kw name="User Closes Browser" owner="support">
+<kw name="User Should Close Browser" owner="businessLogic">
+<kw name="Close Browser" owner="SeleniumLibrary">
+<doc>Closes the current browser.</doc>
+<status status="PASS" start="2026-06-16T19:10:28.315843" elapsed="2.536021"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:28.314848" elapsed="2.537016"/>
+</kw>
+<status status="PASS" start="2026-06-16T19:10:28.313847" elapsed="2.538017"/>
+</kw>
+<doc>Verify that user can log out successfully</doc>
+<tag>Logout</tag>
+<tag>Smoke</tag>
+<status status="PASS" start="2026-06-16T19:10:16.495233" elapsed="14.357630"/>
+</test>
+<status status="PASS" start="2026-06-16T19:10:16.103283" elapsed="14.757590"/>
+</suite>
+<status status="PASS" start="2026-06-16T19:10:16.096273" elapsed="14.781147"/>
+</suite>
+<status status="PASS" start="2026-06-16T19:10:16.069940" elapsed="14.812544"/>
+</suite>
+<status status="PASS" start="2026-06-16T19:10:16.058928" elapsed="14.830849"/>
+</suite>
+<status status="PASS" start="2026-06-16T19:10:16.036929" elapsed="14.857848"/>
+</suite>
+<status status="PASS" start="2026-06-16T19:10:15.990705" elapsed="14.914073"/>
+</suite>
+<statistics>
+<total>
+<stat pass="1" fail="0" skip="0">All Tests</stat>
+</total>
+<tag>
+<stat pass="1" fail="0" skip="0">Logout</stat>
+<stat pass="1" fail="0" skip="0">Smoke</stat>
+</tag>
+<suite>
+<stat name="AutomationRF" id="s1" pass="1" fail="0" skip="0">AutomationRF</stat>
+<stat name="MyProjectFolder" id="s1-s1" pass="1" fail="0" skip="0">AutomationRF.MyProjectFolder</stat>
+<stat name="Test" id="s1-s1-s1" pass="1" fail="0" skip="0">AutomationRF.MyProjectFolder.Test</stat>
+<stat name="Web" id="s1-s1-s1-s1" pass="1" fail="0" skip="0">AutomationRF.MyProjectFolder.Test.Web</stat>
+<stat name="Scenario" id="s1-s1-s1-s1-s1" pass="1" fail="0" skip="0">AutomationRF.MyProjectFolder.Test.Web.Scenario</stat>
+<stat name="Logout" id="s1-s1-s1-s1-s1-s1" pass="1" fail="0" skip="0">AutomationRF.MyProjectFolder.Test.Web.Scenario.Logout</stat>
+</suite>
+</statistics>
+<errors>
+</errors>
+</robot>
